@@ -1,6 +1,19 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+    --color-*: initial;
+    --color-background: #3b579a;
+    --color-header: #b6e1f9;
+    --color-white: #fff;
+    --color-cardBackground: hsla(0, 0%, 100%, .8);
+    --color-green: #4caf50;
+    --color-footerBackground: #fdf2d7;
+    --color-dark: #222;
+
+    --font-*: initial;
+    --font-mono: "Space Mono", monospace;
+}
 
 /* Fixes sticky menu from covering anchors */
 [id]::before {

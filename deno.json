@@ -1,15 +1,47 @@
 {
   "tasks": {
-    "lume": "echo \"import 'lume/cli.ts'\" | deno run -A -",
+    "lume": "deno run -P=lume lume/cli.ts",
     "build": "deno task lume",
     "serve": "deno task lume -s",
-    "lock": "deno cache --lock-write build.ts"
+    "outdated": "deno outdated"
   },
   "compilerOptions": {
+    "types": ["lume/types.ts"],
     "jsx": "react-jsx",
-    "jsxImportSource": "npm:preact"
+    "jsxImportSource": "lume"
   },
+  "unstable": ["fmt-component"],
   "imports": {
-    "lume/": "https://deno.land/x/lume@v2.2.0/"
+    "lume/": "https://deno.land/x/lume@v3.2.5/",
+    "lume/jsx-runtime": "https://cdn.jsdelivr.net/gh/oscarotero/ssx@0.1.16/jsx-runtime.ts",
+    "markdown-it-anchor": "npm:markdown-it-anchor@^10.0.0",
+    "npm:markdown-it@14.1.1": "npm:markdown-it@^14.3.3",
+    "npm:esbuild@0.28.0": "npm:esbuild@^0.28.1"
+  },
+  "permissions": {
+    "lume": {
+      "read": true,
+      "write": ["./"],
+      "import": [
+        "cdn.jsdelivr.net:443",
+        "jsr.io:443",
+        "deno.land:443",
+        "esm.sh:443"
+      ],
+      "net": [
+        "0.0.0.0",
+        "127.0.0.1:9229",
+        "cdn.jsdelivr.net:443",
+        "data.jsdelivr.com:443",
+        "jsr.io:443",
+        "deno.land:443",
+        "esm.sh:443",
+        "registry.npmjs.org:443"
+      ],
+      "env": true,
+      "run": true,
+      "ffi": true,
+      "sys": true
+    }
   }
 }

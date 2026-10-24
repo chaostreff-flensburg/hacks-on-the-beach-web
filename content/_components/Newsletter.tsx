@@ -12,14 +12,14 @@ export default () => (
         aria-label="Deine E-Mail Adresse (Pflichtfeld)"
         required
         placeholder="E-Mail"
-        class="block w-full px-2 py-1 mb-2 rounded"
+        class="block w-full px-2 py-1 mb-2 rounded bg-white"
       />
       <input
         type="text"
         name="name"
         aria-label="Deine Name  (optional)"
         placeholder="Name (optional)"
-        class="block w-full px-2 py-1 mb-2 rounded"
+        class="block w-full px-2 py-1 mb-2 rounded bg-white"
       />
 
       <input
@@ -35,7 +35,7 @@ export default () => (
       <button
         type="submit"
         aria-label="Jetzt Abbonieren"
-        class="btn btn-success bg-green text-white px-4 py-2 rounded"
+        class="btn btn-success bg-green text-white px-4 py-2 rounded cursor-pointer"
       >
         Abonnieren
       </button>

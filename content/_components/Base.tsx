@@ -1,4 +1,6 @@
 export default ({ title, children, ...props }) => (
+  <>
+  {{ __html: "<!DOCTYPE html>" }}
   <html lang="de">
     <head>
       <title>
@@ -16,4 +18,5 @@ export default ({ title, children, ...props }) => (
     </head>
     <body class="bg-background font-mono text-dark w-full">{children}</body>
   </html>
+  </>
 );

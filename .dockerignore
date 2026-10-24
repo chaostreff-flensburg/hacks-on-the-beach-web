@@ -1,0 +1,6 @@
+.git
+_site
+_bin
+.vscode
+Dockerfile
+.dockerignore
