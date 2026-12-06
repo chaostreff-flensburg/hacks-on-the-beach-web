@@ -5,24 +5,23 @@ layout: Default.tsx
 url: /
 ---
 
-# Hacks on the Beach 2026 #hotb26
+# Hacks on the Beach 2027 #hotb27
 
-Save the Date: 11.09 (friday) - 13.09.2026.
+Save the Date: 08.10. (friday) - 10.10.2027.
 
-Hacks on the Beach is a small hack & frickel festival right on the Flensburg Fjord. For the fourth time, you can spend a whole weekend working on your own and other projects with a view of the sea. There are also super cool people, delicious food and lots of fun. [To the ticket shop](https://tickets.c3fl.de/c3fle/hotb-26/)
+Hacks on the Beach is a small hack & frickel festival right on the Flensburg Fjord. For the fourth time, you can spend a whole weekend working on your own and other projects with a view of the sea. There are also super cool people, delicious food and lots of fun. [To the ticket shop TBD](https://hotb.c3fl.de/en/)
 
 <p>WHERE:<br>Strandpavillon Solitüde<br>54°49’20.8″N 9°29’22.1″E<br>Flensburg, Germany</p>
 
 [Open Streep Map](https://www.openstreetmap.org/search?query=54.82238%2C9.48952#map=19/54.82238/9.48952) | [Google Maps](https://www.google.com/maps/place/Solitude+Restaurant/@54.8213002,9.4866206,17z/data=!4m5!3m4!1s0x47b343af6afc09e5:0x8d4742d2e8b0b4af!8m2!3d54.8207686!4d9.4882353)
 
-<p>WHEN:<br>11 - 13 September 2026, from Friday to Sunday</p>
+<p>WHEN:<br>08 - 10 October 2027, from Friday to Sunday</p>
     
-<p>COSTS:<br>You need a free ticket to participate. We would be delighted if you could support the event with a voluntary donation so that we can pay for rent and catering. You can find the donation recommendation in the <a target="_blank" href="https://tickets.c3fl.de/c3fle/hotb-26/">ticket shop</a>.</p>
+<p>MOTTO:<br><code>Meer-Wellen Schlagen (punching sea waves, or something)</code><br></p>
+
+<p>COSTS:<br>You need a free ticket to participate. We would be delighted if you could support the event with a voluntary donation so that we can pay for rent and catering. You can find the donation recommendation in the <a target="_blank" href="https://hotb.c3fl.de/en/">ticket shop TBD</a>.</p>
 
 <p>WHO:<br>The whole thing is organised by Germany's northernmost hackspace, the Chaos Computer Club Flensburg e.V.! We have been bringing and creating chaos in Flensburg since 2015 and are happy to show visitors our most beautiful beaches.</p>
-
-<p>MOTTO:<br><code>Schwammintelligenz</code><br><img src="../assets/schwammhirn.svg" alt="Sponge Brain" width="200"/></p>
-
 
 <video controls>
   <source src="/assets/hotb-drone-night.webm" type="video/webm">
@@ -37,38 +36,33 @@ There is a lot of room in the time table for workshops, talks and other cool thi
 
 So feel free to contribute (just send us an e-mail to hotb@chaostreff-flensburg.de and we add it to our time table below)!
 
-### Friday - Day 1 - 11.09.2026
+!!! THE PROGRAM IS IN EARLY PROTOTYPE PHASE (things may change) !!!
+
+### Friday - Day 1 - 08.10.2027
 
 | When | What |
 | :-- | :-- |
 | 10:00 | Official Opening |
-| 13:30 | Swimming in the Baltic Sea (DIY Session) |
 | 14:30 | Coffe and snacks |
 | 19:00 | Food - oven vegetables |
-| 02:30 | End of Day 1 (02:30 12.09.2026) |
+| 02:30 | End of Day 1 (02:30 09.10.2027) |
 
-### Saturday - Day 2 - 12.09.2026
+### Saturday - Day 2 - 09.10.2027
 
 | When | What |
 | :-- | :-- |
 | ~09:15 | Doors Opening Day 2 |
 | 09:30 | Breakfast |
-| 11:00 | Swimming in the Baltic Sea (DIY Session) |
-| 13:00 | Special-Jugendtreff: Jung-Hacker*innen-Tag (extra ticket needed) |
-| 14:00 | OpenStreetComplete Walk (meetup in front of the venue) |
 | 14:30 | Coffe and snacks |
-| 15:00 | Vortrag "50 Millisekunden" |
-| 16:30 | Workshop (6-9 Leute) Bessere Kommunikation (aus Fehlern lernen, statt sie zu wiederholen) |
 | 18:00 | Food - diy vegan kebab plate |
-| 02:30 | End of Day 2 (02:30 13.09.2026) |
+| 02:30 | End of Day 2 (02:30 10.10.2027) |
 
-### Sunday - Day 3 - 13.09.2026
+### Sunday - Day 3 - 10.10.2027
 
 | When | What |
 | :-- | :-- |
 | ~09:15 | Doors Opening Day 3 |
 | 09:30 | Breakfast |
-| 11:00 | Swimming in the Baltic Sea (DIY Session) |
 | 13:00 | Closing & Goodbye |
 | until ready | Dismantling |
 | 16:00 | Hand over location - everything must be tidy and clean |
@@ -118,7 +112,7 @@ By all means! That's exactly what our events are all about: tinkering, crafting,
 
 ### How much does a ticket cost?
 
-Tickets are free, but you can make a voluntary contribution to the event (a donation). The money will be administered by the Chaos Computer Club Flensburg e.V. (non-profit organisation).
+Tickets are free, but you can make a voluntary contribution to the event (a donation). The money will be administrated by the Chaos Computer Club Flensburg e.V. (non-profit organisation).
 
 ### Travelling
 
@@ -128,7 +122,7 @@ You can find the bus connections in Flensburg in the DB-Navigator or at [nah.sh]
 FlixBus travels from most major cities in Germany (Kiel, Hamburg, Bremen, Hanover, Berlin,...) and Denmark (Aarhus, Copenhagen, Kolding,...). All connections end at the railway station in Flensburg. With Sydtrafik there is also a Danish provider that stops at the ZOB. It is about 30 minutes by bike from the railway station to Hacks on the Beach. By bus, it is approx. 5 minutes from the ZOB to the railway station.
 
 #### Train
-There are various train connections ~~ from Kiel (approx. 1 hour) and ~~ from Hamburg (approx. 2 hours) by regional train. There is often even mobile internet and power sockets on the trains. You should not rely on mobile internet and enjoy the digital detox. Occasionally, Danish ICs also run from Hamburg to Flensburg. There is a daily EC connection from Prague to Flensburg. For groups without a €49 ticket, the Schleswig-Holstein ticket from Hamburg is worthwhile. You can buy Sparpreis tickets via detours, which are also worthwhile due to the high regional train prices. You can travel from Denmark with the Danish State Railway.
+There are various train connections ~~ from Kiel (approx. 1 hour) and ~~ from Hamburg (approx. 2 hours) by regional train. There is often even mobile internet and power sockets on the trains. You should not rely on mobile internet and enjoy the digital detox. Occasionally, Danish ICs also run from Hamburg to Flensburg. There is a daily EC connection from Prague to Flensburg. For groups without a Germany-Ticket (~€67), the Schleswig-Holstein ticket from Hamburg is worthwhile. You can buy Sparpreis tickets via detours, which are also worthwhile due to the high regional train prices. You can travel from Denmark with the Danish State Railway.
 
 #### Car
 
@@ -151,9 +145,9 @@ There are two hostels in Flensburg:
 - [seemansheim flensburg](https://www.seemannsheim-flensburg.de/) (Very close to the harbour)
 - There is also a [DJH - Youth Hostel](https://www.jugendherberge.de/jugendherbergen/flensburg/)
 
-There are various hotels in Flensburg. [Booking](https://www.booking.com/searchresults.en-gb.html?ss=Flensburg+Solit%C3%BCde%2C+Flensburg%2C+Schleswig-Holstein%2C+Deutschland&ssne=Flensburg&ssne_untouched=Flensburg&label=gen173nr-1FCAEoggI46AdIM1gEaKoBiAEBmAEHuAEZyAEM2AEB6AEB-AELiAIBqAIDuALF4PuyBsACAdICJDZhZDhmZjFjLWFjODktNDE0My05YTkzLTc1OWEyMDcxYWM3NNgCBuACAQ&sid=3842d8c8b4cadcf25c8d8d6575f077ff&aid=304142&lang=en-gb&sb=1&src_elem=sb&src=searchresults&dest_id=10764043&dest_type=hotel&ac_position=0&ac_click_type=b&ac_langcode=de&ac_suggestion_list_length=5&search_selected=true&search_pageview_id=0fe14bb27e00011c&ac_meta=GhAzOGE0NGJjNGMzMWMwMjE3IAAoATICZGU6EUZsZW5zYnVyZyBzb2xpdMO8QABKAFAA&checkin=2026-09-11&checkout=2026-09-13&group_adults=1&no_rooms=1&group_children=0).
+There are various hotels in Flensburg. [Booking](https://www.booking.com/searchresults.en-gb.html?ss=Flensburg+Solit%C3%BCde%2C+Flensburg%2C+Schleswig-Holstein%2C+Deutschland&ssne=Flensburg&ssne_untouched=Flensburg&label=gen173nr-1FCAEoggI46AdIM1gEaKoBiAEBmAEHuAEZyAEM2AEB6AEB-AELiAIBqAIDuALF4PuyBsACAdICJDZhZDhmZjFjLWFjODktNDE0My05YTkzLTc1OWEyMDcxYWM3NNgCBuACAQ&sid=3842d8c8b4cadcf25c8d8d6575f077ff&aid=304142&lang=en-gb&sb=1&src_elem=sb&src=searchresults&dest_id=10764043&dest_type=hotel&ac_position=0&ac_click_type=b&ac_langcode=de&ac_suggestion_list_length=5&search_selected=true&search_pageview_id=0fe14bb27e00011c&ac_meta=GhAzOGE0NGJjNGMzMWMwMjE3IAAoATICZGU6EUZsZW5zYnVyZyBzb2xpdMO8QABKAFAA&checkin=2027-10-08&checkout=2027-10-10&group_adults=1&no_rooms=1&group_children=0).
 
-There are also holiday flats on e.g. [Airbnb](https://www.airbnb.co.uk/s/Flensburg-Solit%C3%BCde-Strand--Solit%C3%BCder-Stra%C3%9Fe--Flensburg--Deutschland/homes?tab_id=home_tab&refinement_paths%5B%5D=%2Fhomes&flexible_trip_lengths%5B%5D=one_week&monthly_start_date=2026-07-01&monthly_length=3&monthly_end_date=2026-10-01&price_filter_input_type=0&channel=EXPLORE&query=Flensburg%20Solit%C3%BCde%20Strand%2C%20Flensburg%2C%20Deutschland&place_id=ChIJ3ZHxQrhDs0cR-aOMByp4ZM4&location_bb=QltIo0EXwhpCW0XgQRe3DQ%3D%3D&date_picker_type=calendar&checkin=2026-09-11&checkout=2026-09-13&adults=1&source=structured_search_input_header&currency=EUR). 
+There are also holiday flats on e.g. [Airbnb](https://www.airbnb.co.uk/s/Flensburg-Solit%C3%BCde-Strand--Solit%C3%BCder-Stra%C3%9Fe--Flensburg--Deutschland/homes?tab_id=home_tab&refinement_paths%5B%5D=%2Fhomes&flexible_trip_lengths%5B%5D=one_week&monthly_start_date=2027-10-08&monthly_length=3&monthly_end_date=2027-10-10&price_filter_input_type=0&channel=EXPLORE&query=Flensburg%20Solit%C3%BCde%20Strand%2C%20Flensburg%2C%20Deutschland&place_id=ChIJ3ZHxQrhDs0cR-aOMByp4ZM4&location_bb=QltIo0EXwhpCW0XgQRe3DQ%3D%3D&date_picker_type=calendar&checkin=2027-10-08&checkout=2027-10-10&adults=1&source=structured_search_input_header&currency=EUR). 
 
 It is also possible to rent holiday flats via the [Genossenschaftlichen Gäste Wohnung Ring](https://www.gaeworing.de/gaestewohnungen/flensburg/wohnungen.html). If you are not a member of one of these co-operatives, please send us an e-mail.
 
@@ -161,10 +155,10 @@ It is also possible to rent holiday flats via the [Genossenschaftlichen Gäste W
 There is a campsite in [Jarplund](http://www.campingplatz-jarplund.de/), but unfortunately it is quite far away and not really easy to reach by public transport.
 
 #### Miscellaneous
-It is possible to spend the night in a "gym" free of charge. However, this room only has toilets and **no** shower. If you are interested, please send us an [e-mail](mailto:hotb@chaostreff-flensburg.de).
+It is possible to spend the night in a "gym" free of charge. However, this room only has toilets and **no** shower. If you are interested, please send us an [e-mail](mailto:hotb@chaostreff-flensburg.de) at least a few days ahead of the event.
 
 ### Beverages
-We will bring mate, Fritz-Kola and some Fritz lemonades and make them available for a donation. There will be tap water and we will also bring a kettle, but it is better if you bring your own tea.
+We will bring sparkling water, mate and some lemonades and make them available for a donation. There will be tap water and we will also bring a kettle, but it is better if you bring your own tea.
 You can also bring your own drinks.
 
 ### Bring with you
@@ -175,14 +169,8 @@ The event takes place on the 1st floor and there is no lift. There is no accessi
 
 There is no separate quiet room. The entire event takes place in a long, curved room.
 
-### Meetups
-
-#### Danish-German region Toki Pona society annual meeting
-
-The Danish-German region Toki Pona society works to promote the Toki Pona movement. Our annual meeting is co-located with Hacks on the Beach. We invite newcomers to join.
-
 ### Feedback
-Do you have feedback? We have a [Pad](https://md.c3fl.de/hotb26_feedback)
+Do you have feedback? We have a [Pad](https://md.c3fl.de/hotb27_feedback)
 
 ## Contact
 
